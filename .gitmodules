@@ -1,0 +1,8 @@
+[submodule "third_party/uBlock"]
+	path = third_party/uBlock
+	url = https://github.com/brave/uBlock
+	shallow = true
+[submodule "third_party/adblock-resources"]
+	path = third_party/adblock-resources
+	url = https://github.com/brave/adblock-resources
+	shallow = true
